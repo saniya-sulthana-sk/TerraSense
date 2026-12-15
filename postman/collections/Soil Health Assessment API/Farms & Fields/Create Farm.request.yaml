@@ -1,0 +1,18 @@
+$kind: http-request
+name: Create Farm
+description: 'Creates a new farm record with owner, location, and area.'
+method: POST
+url: '{{baseUrl}}/farms'
+order: 1000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Green Valley Farm",
+      "owner_name": "Saniya",
+      "location": "Karnataka, India",
+      "area_acres": 25.5
+    }

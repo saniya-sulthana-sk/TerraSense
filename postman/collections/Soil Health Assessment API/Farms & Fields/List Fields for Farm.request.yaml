@@ -1,0 +1,6 @@
+$kind: http-request
+name: List Fields for Farm
+description: 'Lists all fields that belong to a given farm.'
+method: GET
+url: '{{baseUrl}}/farms/1/fields'
+order: 4000

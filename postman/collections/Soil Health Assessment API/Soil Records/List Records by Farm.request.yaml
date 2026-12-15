@@ -1,0 +1,6 @@
+$kind: http-request
+name: List Records by Farm
+description: 'Lists all soil records across the fields of a farm.'
+method: GET
+url: '{{baseUrl}}/soil-records/farm/1'
+order: 4000

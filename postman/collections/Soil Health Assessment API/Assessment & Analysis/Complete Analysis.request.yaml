@@ -1,0 +1,34 @@
+$kind: http-request
+name: Complete Analysis
+description: 'Runs the full analysis pipeline over the provided soil, image, and crop features.'
+method: POST
+url: '{{baseUrl}}/analysis/'
+order: 2000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "image_id": 1,
+      "nitrogen": 40,
+      "phosphorus": 30,
+      "potassium": 35,
+      "ph": 6.5,
+      "organic_matter": 2.1,
+      "moisture": 45,
+      "organic_carbon": 0.8,
+      "electrical_conductivity": 1.2,
+      "temperature": 28,
+      "humidity": 60,
+      "rainfall": 120,
+      "crop_type": "Rice",
+      "crop_growth_stage": "Vegetative",
+      "season": "Kharif",
+      "irrigation_type": "Drip",
+      "previous_crop": "Wheat",
+      "region": "South",
+      "fertilizer_used_last_season": 50,
+      "yield_last_season": 3.2
+    }

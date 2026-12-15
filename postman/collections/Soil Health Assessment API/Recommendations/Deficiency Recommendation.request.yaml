@@ -1,0 +1,19 @@
+$kind: http-request
+name: Deficiency Recommendation
+description: 'Analyzes soil nutrient values and returns nutrient-deficiency recommendations.'
+method: POST
+url: '{{baseUrl}}/recommendations/deficiency'
+order: 1000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nitrogen": 40,
+      "phosphorus": 30,
+      "potassium": 35,
+      "ph": 6.5,
+      "organic_matter": 2.1
+    }

@@ -1,0 +1,6 @@
+$kind: collection
+name: Soil Health Assessment API
+description: 'REST API for the AI-Based Soil Health Assessment System (FastAPI backend). Covers farm/field management, soil image upload with CNN soil-type prediction, structured soil records, nutrient-deficiency & fertilizer recommendations, and combined assessment/analysis endpoints. Base URL defaults to a local uvicorn server.'
+variables:
+  - key: baseUrl
+    value: 'http://127.0.0.1:8000'

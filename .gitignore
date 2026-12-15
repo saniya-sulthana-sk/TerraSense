@@ -1,0 +1,28 @@
+environment/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+
+# Locally trained model artifacts
+backend/artifacts/
+backend/uploads/
+backend/uvicorn*.log
+data/soil_dataset/
+/.idea
+
+# Database and temporary files
+*.db
+*.sqlite
+*.sqlite3
+debug.log
+*.log
+
+# Environment and generated files
+.env
+.venv/

@@ -1,0 +1,6 @@
+$kind: http-request
+name: List Farms
+description: 'Returns all farms registered in the system.'
+method: GET
+url: '{{baseUrl}}/farms'
+order: 2000

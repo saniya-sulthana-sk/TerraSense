@@ -1,0 +1,33 @@
+$kind: http-request
+name: Fertilizer Recommendation
+description: 'Returns a fertilizer recommendation based on soil, crop, and environmental features.'
+method: POST
+url: '{{baseUrl}}/recommendations/fertilizer'
+order: 2000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "Soil_Type": "Alluvial",
+      "Soil_pH": 6.5,
+      "Soil_Moisture": 45,
+      "Organic_Carbon": 0.8,
+      "Electrical_Conductivity": 1.2,
+      "Nitrogen_Level": 40,
+      "Phosphorus_Level": 30,
+      "Potassium_Level": 35,
+      "Temperature": 28,
+      "Humidity": 60,
+      "Rainfall": 120,
+      "Crop_Type": "Rice",
+      "Crop_Growth_Stage": "Vegetative",
+      "Season": "Kharif",
+      "Irrigation_Type": "Drip",
+      "Previous_Crop": "Wheat",
+      "Region": "South",
+      "Fertilizer_Used_Last_Season": 50,
+      "Yield_Last_Season": 3.2
+    }

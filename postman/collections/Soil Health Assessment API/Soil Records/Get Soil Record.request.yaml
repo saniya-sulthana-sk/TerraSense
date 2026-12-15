@@ -1,0 +1,6 @@
+$kind: http-request
+name: Get Soil Record
+description: 'Retrieves a single soil record by id.'
+method: GET
+url: '{{baseUrl}}/soil-records/1'
+order: 2000

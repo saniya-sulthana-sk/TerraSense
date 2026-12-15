@@ -1,0 +1,17 @@
+$kind: http-request
+name: Create Field
+description: 'Creates a field belonging to a farm.'
+method: POST
+url: '{{baseUrl}}/fields'
+order: 3000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "farm_id": 1,
+      "name": "North Field",
+      "area_acres": 5.0
+    }

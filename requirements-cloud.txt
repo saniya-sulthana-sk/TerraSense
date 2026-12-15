@@ -1,0 +1,3 @@
+# Install alongside requirements.txt when using the selected managed object store.
+boto3>=1.34,<2
+google-cloud-storage>=2.16,<4

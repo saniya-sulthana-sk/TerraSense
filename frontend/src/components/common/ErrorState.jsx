@@ -1,0 +1,1 @@
+export default function ErrorState({ title = "We couldn't complete the request.", onRetry }) { return <div className="error-state" role="alert"><strong>{title}</strong>{onRetry && <button type="button" className="btn btn-quiet" onClick={onRetry}>Try again</button>}</div>; }

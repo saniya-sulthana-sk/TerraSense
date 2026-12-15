@@ -1,0 +1,14 @@
+$kind: http-request
+name: Upload Soil Image
+description: Uploads a JPEG/PNG soil image and runs CNN soil-type prediction.
+method: POST
+url: "{{baseUrl}}/images/?field_id=1"
+order: 1000
+queryParams:
+  field_id: "1"
+body:
+  type: formdata
+  content:
+    - type: file
+      key: file
+      src: ""

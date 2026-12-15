@@ -1,0 +1,22 @@
+$kind: http-request
+name: Create Soil Record
+description: 'Stores a structured soil nutrient/measurement record for a field.'
+method: POST
+url: '{{baseUrl}}/soil-records'
+order: 1000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "field_id": 1,
+      "nitrogen": 40,
+      "phosphorus": 30,
+      "potassium": 35,
+      "ph": 6.5,
+      "organic_matter": 2.1,
+      "moisture": 45,
+      "notes": "Post-monsoon sample"
+    }

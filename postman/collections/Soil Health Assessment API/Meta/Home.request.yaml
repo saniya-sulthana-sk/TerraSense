@@ -1,0 +1,6 @@
+$kind: http-request
+name: Home
+description: 'Returns the API root/welcome payload.'
+method: GET
+url: '{{baseUrl}}/'
+order: 1000

@@ -46,19 +46,18 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# Explicit development/production origins from CORS_ORIGINS.
+# CORS configuration from environment variables.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "http://10.85.242.230:3000",
+        origin.strip()
+        for origin in settings.cors_origins.split(",")
+        if origin.strip()
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 @app.get("/", tags=["meta"])
 def home():
